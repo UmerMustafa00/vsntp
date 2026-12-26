@@ -1,102 +1,32 @@
-# Vision Sheild (Surveillance Project)
+# Vision Shield
 
-Vision Shield Advanced Surveillance Network for Total Protection (VSTP)
+A surveillance project with a desktop app and a mobile app. It covers intrusion alerts, vehicle counting and ID-card entry at a gate.
 
-# 🚀 Vision Shield Advanced Surveillance Network for Total Protection (VSTP)
+This repository has the project overview and screenshots. The source code is not included.
 
-The **Vision Shield Advanced Surveillance Network for Total Protection (VSTP)** is an innovative security solution designed to enhance perimeter protection and access control using advanced camera technology and sophisticated algorithms. This cutting-edge system integrates multiple security functionalities into a unified platform, offering real-time monitoring, intrusion detection, vehicle tracking, and access management capabilities.
+![Desktop app comparing a video with a marked zone used for intrusion alerts](vsntp2.png)
 
----
-## 📷 Screenshots
+## What it does
 
-### Screenshot 1
-![Screenshot 1](vsntp1.png)
+- **Intrusion alerts:** mark a zone in the video and get an alert when a person enters it.
+- **Vehicle monitoring:** count vehicles in and out, and flag vehicles that stay too long.
+- **Number plates:** keep number plate data in the desktop app.
+- **Gate entry:** scan a CNIC (Pakistan's national identity card) and upload the visitor's details from a phone.
+- **Mobile app:** see vehicle counts away from the desk.
 
-### Screenshot 2
-![Screenshot 2](vsntp2.png)
+## Built with
 
-### Screenshot 3
-![Screenshot 3](vsntp3.png)
+| Part | Technology |
+| --- | --- |
+| Mobile and desktop apps | Flutter |
+| Backend | Python |
+| Computer vision | YOLOv8, OpenCV |
+| Data | Firebase Realtime Database |
 
-### Screenshot 4
-![Screenshot 4](vsntp4.png)
+## More screenshots
 
-### Screenshot 5
-![Screenshot 5](vsntp5.png)
----
+| Vehicle counts on mobile | Gate entry on mobile |
+| --- | --- |
+| <img src="vsntp4.png" width="260" alt="Phone showing total cars, cars in and cars out"> | <img src="vsntp5.png" width="260" alt="Gate data entry form with a Scan CNIC button"> |
 
-## 🎯 Objectives
-
-In an era of escalating security challenges, traditional measures often fall short. VSTP addresses these gaps by providing:
-
-- **Vigilant Eyes:** Advanced cameras strategically placed to monitor and detect potential threats.  
-- **Intelligent Detection:** AI-powered algorithms to distinguish routine activities from security risks.  
-- **Vehicle Vigilance:** Real-time vehicle counting, tracking, and anomaly detection.  
-- **Identity Assurance:** CNIC (Computerized National Identity Card) verification for robust access control.  
-- **Instant Alerts:** Real-time notifications via mobile and desktop applications.  
-- **Centralized Command:** A user-friendly desktop interface for efficient management.  
-- **Mobile Empowerment:** A powerful mobile app enabling remote monitoring and control.  
-
----
-
-## 🌍 Socio-Economic Benefits
-
-Surveillance technologies, with over **350 million cameras worldwide**, play a critical role in modern society. VSTP contributes by:
-
-- Enhancing public safety.  
-- Reducing crime through proactive monitoring.  
-- Balancing security needs with privacy concerns.  
-- Providing a scalable solution adaptable to smart homes, businesses, and critical infrastructure.  
-
----
-
-## 🛠️ Methodologies
-
-The VSTP project employs modern development practices and technologies:
-
-- **Frontend Development:** Flutter for cross-platform mobile and desktop applications.  
-- **Backend Development:** Python for scalable backend services and machine learning integration.  
-- **Database Management:** Firebase Realtime Database for real-time data storage and synchronization.  
-- **Computer Vision Integration:** OpenCV and YOLOv8 for intrusion detection and vehicle monitoring.  
-- **Development Environment:** Visual Studio and Google Colab.  
-- **Testing:** Unit testing, integration testing, and user acceptance testing.  
-- **Deployment:** Windows platform with future potential for cross-platform support.  
-
----
-
-## 📊 Outcomes
-
-VSTP delivers significant value to stakeholders:
-
-- **For Security Personnel:** Enhanced tools for intrusion detection, vehicle tracking, and identity verification.  
-- **For Management:** Centralized control and instant notifications for swift decision-making.  
-- **For Users:** Improved safety, privacy protection, and operational efficiency.  
-
----
-
-## 📲 Getting Started
-
-### **Prerequisites**
-Ensure you have the following installed:
-- **Python 3.x**  
-- **Flutter SDK**  
-- **Firebase Account**  
-- **Visual Studio Code**  
-
-### **Installation**
-
-**1. Clone the repository:**
-```bash
-git clone https://github.com/yourusername/VSTP.git
-
----
-
-
-## 📂 Repository Structure
-```plaintext
-├── frontend/      # Flutter code for mobile and desktop apps
-├── backend/       # Python backend services
-├── database/      # Firebase database configurations
-├── models/        # Machine learning models (YOLOv8, OpenCV)
-├── docs/          # Documentation and user guides
-└── tests/         # Testing scripts and test cases
+![Desktop app registration screen](vsntp3.png)
